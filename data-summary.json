@@ -1,0 +1,248 @@
+{
+  "dataset": "ProtectSkills/MaliciousSkillBench",
+  "dataset_revision": "d4b42ce5766a6e0359c987cf59c1007cb3795a90",
+  "split_revision": "893afd609be22a2dfac5a2b94bbebb4eeb99515e",
+  "benchmark_rows": 9740,
+  "upstream_redacted_rows": 542,
+  "public_fallback_rows": 5,
+  "truncated_rows": 1,
+  "max_document_characters": 100000,
+  "statistics_columns": [
+    "log_chars",
+    "log_words",
+    "log_lines",
+    "log_headings",
+    "log_code_fence_lines",
+    "digit_fraction",
+    "punctuation_fraction",
+    "whitespace_fraction"
+  ],
+  "protocols": {
+    "random": {
+      "source_ids": {
+        "train": [
+          "SRC001",
+          "SRC002",
+          "SRC004",
+          "SRC005",
+          "SRC006",
+          "SRC008",
+          "SRC009",
+          "SRC010",
+          "SRC011",
+          "SRC012",
+          "SRC013"
+        ],
+        "validation": [
+          "SRC001",
+          "SRC002",
+          "SRC004",
+          "SRC005",
+          "SRC006",
+          "SRC008",
+          "SRC009",
+          "SRC010",
+          "SRC011",
+          "SRC012",
+          "SRC013"
+        ],
+        "test": [
+          "SRC001",
+          "SRC002",
+          "SRC004",
+          "SRC005",
+          "SRC006",
+          "SRC009",
+          "SRC010",
+          "SRC011",
+          "SRC012",
+          "SRC013"
+        ]
+      },
+      "malicious_family_overlap": {
+        "train_vs_validation": 320,
+        "train_vs_test": 540,
+        "validation_vs_test": 150
+      },
+      "splits": {
+        "train": {
+          "rows": 6818,
+          "malicious": 5254,
+          "benign": 1564,
+          "tfidf_columns": 30000,
+          "tfidf_nonzero": 3047434,
+          "upstream_redacted_rows": 383,
+          "public_fallback_rows": 4,
+          "truncated_rows": 1
+        },
+        "validation": {
+          "rows": 974,
+          "malicious": 750,
+          "benign": 224,
+          "tfidf_columns": 30000,
+          "tfidf_nonzero": 435562,
+          "upstream_redacted_rows": 59,
+          "public_fallback_rows": 0,
+          "truncated_rows": 0
+        },
+        "test": {
+          "rows": 1948,
+          "malicious": 1501,
+          "benign": 447,
+          "tfidf_columns": 30000,
+          "tfidf_nonzero": 903436,
+          "upstream_redacted_rows": 100,
+          "public_fallback_rows": 1,
+          "truncated_rows": 0
+        }
+      },
+      "excluded_rows": 0
+    },
+    "m_structural_disjoint": {
+      "source_ids": {
+        "train": [
+          "SRC001",
+          "SRC002",
+          "SRC004",
+          "SRC005",
+          "SRC006",
+          "SRC008",
+          "SRC009",
+          "SRC010",
+          "SRC011",
+          "SRC012",
+          "SRC013"
+        ],
+        "validation": [
+          "SRC001",
+          "SRC002",
+          "SRC004",
+          "SRC005",
+          "SRC006",
+          "SRC009",
+          "SRC010",
+          "SRC011",
+          "SRC012",
+          "SRC013"
+        ],
+        "test": [
+          "SRC001",
+          "SRC002",
+          "SRC004",
+          "SRC005",
+          "SRC006",
+          "SRC008",
+          "SRC009",
+          "SRC010",
+          "SRC011",
+          "SRC012",
+          "SRC013"
+        ]
+      },
+      "malicious_family_overlap": {
+        "train_vs_validation": 0,
+        "train_vs_test": 0,
+        "validation_vs_test": 0
+      },
+      "splits": {
+        "train": {
+          "rows": 6818,
+          "malicious": 5254,
+          "benign": 1564,
+          "tfidf_columns": 30000,
+          "tfidf_nonzero": 3176876,
+          "upstream_redacted_rows": 377,
+          "public_fallback_rows": 4,
+          "truncated_rows": 0
+        },
+        "validation": {
+          "rows": 974,
+          "malicious": 750,
+          "benign": 224,
+          "tfidf_columns": 30000,
+          "tfidf_nonzero": 397339,
+          "upstream_redacted_rows": 50,
+          "public_fallback_rows": 0,
+          "truncated_rows": 0
+        },
+        "test": {
+          "rows": 1948,
+          "malicious": 1501,
+          "benign": 447,
+          "tfidf_columns": 30000,
+          "tfidf_nonzero": 802507,
+          "upstream_redacted_rows": 115,
+          "public_fallback_rows": 1,
+          "truncated_rows": 1
+        }
+      },
+      "excluded_rows": 0
+    },
+    "source_disjoint": {
+      "source_ids": {
+        "train": [
+          "SRC001",
+          "SRC002",
+          "SRC004",
+          "SRC005",
+          "SRC006",
+          "SRC008",
+          "SRC010",
+          "SRC013"
+        ],
+        "validation": [
+          "SRC001",
+          "SRC002",
+          "SRC004",
+          "SRC005",
+          "SRC006",
+          "SRC010",
+          "SRC013"
+        ],
+        "test": [
+          "SRC009",
+          "SRC011",
+          "SRC012"
+        ]
+      },
+      "malicious_family_overlap": {
+        "train_vs_validation": 321,
+        "train_vs_test": 30,
+        "validation_vs_test": 5
+      },
+      "splits": {
+        "train": {
+          "rows": 7513,
+          "malicious": 5992,
+          "benign": 1521,
+          "tfidf_columns": 30000,
+          "tfidf_nonzero": 3368510,
+          "upstream_redacted_rows": 474,
+          "public_fallback_rows": 3,
+          "truncated_rows": 1
+        },
+        "validation": {
+          "rows": 835,
+          "malicious": 666,
+          "benign": 169,
+          "tfidf_columns": 30000,
+          "tfidf_nonzero": 368035,
+          "upstream_redacted_rows": 64,
+          "public_fallback_rows": 2,
+          "truncated_rows": 0
+        },
+        "test": {
+          "rows": 1384,
+          "malicious": 839,
+          "benign": 545,
+          "tfidf_columns": 30000,
+          "tfidf_nonzero": 541412,
+          "upstream_redacted_rows": 4,
+          "public_fallback_rows": 0,
+          "truncated_rows": 0
+        }
+      },
+      "excluded_rows": 8
+    }
+  }
+}
