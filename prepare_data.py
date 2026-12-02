@@ -86,7 +86,7 @@ def fetch_inputs(raw_dir, hf_endpoint):
             temporary = Path(temp) / name
             subprocess.run(
                 ["curl", "--fail", "--silent", "--show-error", "--location", "--retry", "2",
-                 "--connect-timeout", "15", "--max-time", "180", "--output", temporary, url],
+                 "--connect-timeout", "15", "--max-time", "600", "--output", temporary, url],
                 check=True,
             )
             verify_checksum(temporary)
